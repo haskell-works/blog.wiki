@@ -2,4 +2,5 @@ Welcome to the blog wiki!
 
 # List of papers to read
 
-* http://ctp.di.fct.unl.pt/~btoninho/depk_draft.pdf
+* [Refinement Kinds, A Theory of Type-Safe Meta-Programming]
+* https://arxiv.org/pdf/1710.10385.pdf
